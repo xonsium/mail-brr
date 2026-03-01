@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit .env Settings</title>
+</head>
+<body>
+    <h1>System Settings (.env)</h1>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <p style="color: green;">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+        <label for="env_data">Environment Variables:</label><br>
+        <textarea name="env_data" id="env_data" rows="15" style="width: 100%; font-family: monospace;">{{ env_text }}</textarea>
+        <br><br>
+        <button type="submit">Save Settings</button>
+    </form>
+</body>
+</html>

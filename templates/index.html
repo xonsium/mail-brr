@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Template Builder</title>
+
+  <!-- SheetJS -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+  <!-- Monaco Loader -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+
+  <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}" />
+</head>
+<body>
+    <header>
+        <h2>Template Builder</h2>
+        <input type="file" id="fileInput" accept=".xlsx,.csv" />
+        <div id="columns"></div>
+        <input type="text" id="subjectInput" placeholder="Enter Email Subject..." class="subject-input" />
+  </header>
+
+  <main>
+    <div id="editor"></div>
+    <iframe id="preview"></iframe>
+  </main>
+
+  <footer>
+    <div class="left-actions">
+      <button id="addQr">Add QR Code</button>
+      <button id="addImg">Add Image</button>
+    </div>
+
+    <button id="sendBtn" class="send-btn">Send</button>
+  </footer>
+  <div id="progress" style="margin-top:10px;font-weight:bold;"></div>
+
+  <script src="{{url_for('static', filename='script.js')}}"></script>
+</body>
+</html>

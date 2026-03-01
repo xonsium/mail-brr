@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  padding: 15px 25px;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+header h2 {
+  margin: 0 0 10px 0;
+}
+
+#fileInput {
+  margin-bottom: 10px;
+}
+
+#columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.column-badge {
+  background: #e8f0fe;
+  color: #1a73e8;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+#editor {
+  width: 50%;
+  height: 100%;
+  border-right: 1px solid #ddd;
+}
+
+#preview {
+  width: 50%;
+  height: 100%;
+  border: none;
+  background: white;
+}
+
+footer {
+  padding: 12px 25px;
+  background: white;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.left-actions button {
+  background: #f1f3f4;
+}
+
+.left-actions button:hover {
+  background: #e0e0e0;
+}
+
+.send-btn {
+  background: #1a73e8;
+  color: white;
+}
+
+.send-btn:hover {
+  background: #1669c1;
+}
+
+.subject-input {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.settings {
+  width: 500px;
+  height: 700px;
+}
