@@ -6,6 +6,9 @@ from flask import Flask, render_template, request, jsonify, flash
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.mime.image import MIMEImage
+from dotenv import load_dotenv
+
+load_dotenv()
 
 app = Flask(__name__)
 app.secret_key = '98a7sd8a78sd97a'
@@ -32,7 +35,7 @@ def send_email(to_email, subject, body, is_html, buffer=None):
             msg.attach(MIMEText(body, 'plain'))
         
         with smtplib.SMTP(os.environ.get('MAIL_SERVER'),
-                         os.environ.get('MAIL_PORT')) as server:
+                         587) as server:
             server.starttls()
             server.login(os.environ.get('MAIL_USERNAME'),
                         os.environ.get('MAIL_PASSWORD'))
